@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+httpx
+sentence-transformers
+chromadb
+pyodbc
+python-dotenv

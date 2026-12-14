@@ -1,0 +1,112 @@
+{
+  "decisions": [
+    {
+      "FirstId": 9,
+      "SecondId": 50,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa, Category khác nhau. Cần người duyệt; khoảng cách không phải kết luận."
+    },
+    {
+      "FirstId": 25,
+      "SecondId": 128,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa, Category khác nhau. Cần người duyệt; khoảng cách không phải kết luận."
+    },
+    {
+      "FirstId": 1102,
+      "SecondId": 1103,
+      "Status": "undetermined",
+      "Reason": "Cùng Name, Address tương tự và tọa độ gần theo ngưỡng kiểm tra. Cần người duyệt, không tự kết luận trùng."
+    },
+    {
+      "FirstId": 174,
+      "SecondId": 359,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa. Cần người duyệt để xác nhận."
+    },
+    {
+      "FirstId": 773,
+      "SecondId": 790,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa, Category khác nhau. Cần người duyệt; khoảng cách không phải kết luận."
+    },
+    {
+      "FirstId": 401,
+      "SecondId": 1142,
+      "Status": "undetermined",
+      "Reason": "Cùng Name, Address tương tự và tọa độ gần theo ngưỡng kiểm tra. Cần người duyệt, không tự kết luận trùng."
+    },
+    {
+      "FirstId": 645,
+      "SecondId": 2001,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa, Category khác nhau. Cần người duyệt; khoảng cách không phải kết luận."
+    },
+    {
+      "FirstId": 1086,
+      "SecondId": 1092,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa. Cần người duyệt để xác nhận."
+    },
+    {
+      "FirstId": 1008,
+      "SecondId": 1024,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa. Cần người duyệt để xác nhận."
+    },
+    {
+      "FirstId": 1035,
+      "SecondId": 1050,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa. Cần người duyệt để xác nhận."
+    },
+    {
+      "FirstId": 1078,
+      "SecondId": 1084,
+      "Status": "undetermined",
+      "Reason": "Cùng Name, Address tương tự và tọa độ gần theo ngưỡng kiểm tra. Cần người duyệt, không tự kết luận trùng."
+    },
+    {
+      "FirstId": 1079,
+      "SecondId": 1085,
+      "Status": "undetermined",
+      "Reason": "Cùng Name, Address tương tự và tọa độ gần theo ngưỡng kiểm tra. Cần người duyệt, không tự kết luận trùng."
+    },
+    {
+      "FirstId": 1080,
+      "SecondId": 1083,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa. Cần người duyệt để xác nhận."
+    },
+    {
+      "FirstId": 1094,
+      "SecondId": 1096,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa. Cần người duyệt để xác nhận."
+    },
+    {
+      "FirstId": 1134,
+      "SecondId": 1743,
+      "Status": "undetermined",
+      "Reason": "Cùng Name, Address tương tự và tọa độ gần theo ngưỡng kiểm tra. Cần người duyệt, không tự kết luận trùng."
+    },
+    {
+      "FirstId": 1169,
+      "SecondId": 1170,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa. Cần người duyệt để xác nhận."
+    },
+    {
+      "FirstId": 1535,
+      "SecondId": 1537,
+      "Status": "undetermined",
+      "Reason": "Cùng Name, Address tương tự và tọa độ gần theo ngưỡng kiểm tra. Cần người duyệt, không tự kết luận trùng."
+    },
+    {
+      "FirstId": 1903,
+      "SecondId": 1972,
+      "Status": "undetermined",
+      "Reason": "Cùng Name và Address đã chuẩn hóa. Cần người duyệt để xác nhận."
+    }
+  ]
+}

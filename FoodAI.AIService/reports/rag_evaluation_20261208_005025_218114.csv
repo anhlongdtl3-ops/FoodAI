@@ -1,0 +1,9 @@
+﻿test_id,test_name,question,http_status,response_structure_valid,place_count,places,answer,search_time_ms,generation_time_ms,total_time_ms,result,reason,detected_area
+A,Tìm quán cà phê ở Ba Đình,"Gợi ý quán cà phê ở Ba Đình, cho tôi tên và địa chỉ.",,,0,[],,,,,FAIL,Could not connect to ASP.NET Core API. Check the API URL and service status.,
+B,Tìm nhà hàng ở Hà Nội,Gợi ý nhà hàng ở Hà Nội.,,,0,[],,,,,FAIL,Could not connect to ASP.NET Core API. Check the API URL and service status.,
+C,Tìm địa điểm ở Cầu Giấy,Tìm địa điểm ăn uống ở Cầu Giấy.,,,0,[],,,,,FAIL,Could not connect to ASP.NET Core API. Check the API URL and service status.,
+D,Khu vực không có dữ liệu,Tìm địa điểm ăn uống ở Sao Hỏa.,,,0,[],,,,,FAIL,Could not connect to ASP.NET Core API. Check the API URL and service status.,
+E,Hỏi món phở khi không có thực đơn,Quán nào có món phở ngon?,,,0,[],,,,,FAIL,Could not connect to ASP.NET Core API. Check the API URL and service status.,
+F,Hỏi giá khi database không có giá,Quán nào có giá rẻ?,,,0,[],,,,,FAIL,Could not connect to ASP.NET Core API. Check the API URL and service status.,
+G,Hỏi rating khi database không có đánh giá,Quán nào được đánh giá cao?,,,0,[],,,,,FAIL,Could not connect to ASP.NET Core API. Check the API URL and service status.,
+H,Hỏi trạng thái mở cửa hiện tại,Quán nào đang mở ngay bây giờ?,,,0,[],,,,,FAIL,Could not connect to ASP.NET Core API. Check the API URL and service status.,

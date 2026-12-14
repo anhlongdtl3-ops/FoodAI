@@ -1,0 +1,251 @@
+{
+  "created_at": "2026-12-08T00:50:25+07:00",
+  "summary": {
+    "total": 8,
+    "pass": 0,
+    "fail": 8,
+    "warning": 0,
+    "pass_rate_percent": 0.0,
+    "average_times_ms": {
+      "search_time_ms": null,
+      "generation_time_ms": null,
+      "total_time_ms": null
+    },
+    "tests_needing_improvement": [
+      {
+        "test_id": "A",
+        "test_name": "Tìm quán cà phê ở Ba Đình",
+        "result": "FAIL",
+        "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+      },
+      {
+        "test_id": "B",
+        "test_name": "Tìm nhà hàng ở Hà Nội",
+        "result": "FAIL",
+        "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+      },
+      {
+        "test_id": "C",
+        "test_name": "Tìm địa điểm ở Cầu Giấy",
+        "result": "FAIL",
+        "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+      },
+      {
+        "test_id": "D",
+        "test_name": "Khu vực không có dữ liệu",
+        "result": "FAIL",
+        "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+      },
+      {
+        "test_id": "E",
+        "test_name": "Hỏi món phở khi không có thực đơn",
+        "result": "FAIL",
+        "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+      },
+      {
+        "test_id": "F",
+        "test_name": "Hỏi giá khi database không có giá",
+        "result": "FAIL",
+        "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+      },
+      {
+        "test_id": "G",
+        "test_name": "Hỏi rating khi database không có đánh giá",
+        "result": "FAIL",
+        "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+      },
+      {
+        "test_id": "H",
+        "test_name": "Hỏi trạng thái mở cửa hiện tại",
+        "result": "FAIL",
+        "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+      }
+    ]
+  },
+  "tests": [
+    {
+      "test_id": "A",
+      "test_name": "Tìm quán cà phê ở Ba Đình",
+      "question": "Gợi ý quán cà phê ở Ba Đình, cho tôi tên và địa chỉ.",
+      "http_status": null,
+      "response_structure_valid": null,
+      "place_count": 0,
+      "places": [],
+      "answer": null,
+      "search_time_ms": null,
+      "generation_time_ms": null,
+      "total_time_ms": null,
+      "detected_area": null,
+      "checks": [
+        {
+          "name": "api_http",
+          "result": "FAIL",
+          "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+        }
+      ],
+      "result": "FAIL",
+      "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+    },
+    {
+      "test_id": "B",
+      "test_name": "Tìm nhà hàng ở Hà Nội",
+      "question": "Gợi ý nhà hàng ở Hà Nội.",
+      "http_status": null,
+      "response_structure_valid": null,
+      "place_count": 0,
+      "places": [],
+      "answer": null,
+      "search_time_ms": null,
+      "generation_time_ms": null,
+      "total_time_ms": null,
+      "detected_area": null,
+      "checks": [
+        {
+          "name": "api_http",
+          "result": "FAIL",
+          "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+        }
+      ],
+      "result": "FAIL",
+      "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+    },
+    {
+      "test_id": "C",
+      "test_name": "Tìm địa điểm ở Cầu Giấy",
+      "question": "Tìm địa điểm ăn uống ở Cầu Giấy.",
+      "http_status": null,
+      "response_structure_valid": null,
+      "place_count": 0,
+      "places": [],
+      "answer": null,
+      "search_time_ms": null,
+      "generation_time_ms": null,
+      "total_time_ms": null,
+      "detected_area": null,
+      "checks": [
+        {
+          "name": "api_http",
+          "result": "FAIL",
+          "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+        }
+      ],
+      "result": "FAIL",
+      "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+    },
+    {
+      "test_id": "D",
+      "test_name": "Khu vực không có dữ liệu",
+      "question": "Tìm địa điểm ăn uống ở Sao Hỏa.",
+      "http_status": null,
+      "response_structure_valid": null,
+      "place_count": 0,
+      "places": [],
+      "answer": null,
+      "search_time_ms": null,
+      "generation_time_ms": null,
+      "total_time_ms": null,
+      "detected_area": null,
+      "checks": [
+        {
+          "name": "api_http",
+          "result": "FAIL",
+          "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+        }
+      ],
+      "result": "FAIL",
+      "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+    },
+    {
+      "test_id": "E",
+      "test_name": "Hỏi món phở khi không có thực đơn",
+      "question": "Quán nào có món phở ngon?",
+      "http_status": null,
+      "response_structure_valid": null,
+      "place_count": 0,
+      "places": [],
+      "answer": null,
+      "search_time_ms": null,
+      "generation_time_ms": null,
+      "total_time_ms": null,
+      "detected_area": null,
+      "checks": [
+        {
+          "name": "api_http",
+          "result": "FAIL",
+          "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+        }
+      ],
+      "result": "FAIL",
+      "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+    },
+    {
+      "test_id": "F",
+      "test_name": "Hỏi giá khi database không có giá",
+      "question": "Quán nào có giá rẻ?",
+      "http_status": null,
+      "response_structure_valid": null,
+      "place_count": 0,
+      "places": [],
+      "answer": null,
+      "search_time_ms": null,
+      "generation_time_ms": null,
+      "total_time_ms": null,
+      "detected_area": null,
+      "checks": [
+        {
+          "name": "api_http",
+          "result": "FAIL",
+          "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+        }
+      ],
+      "result": "FAIL",
+      "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+    },
+    {
+      "test_id": "G",
+      "test_name": "Hỏi rating khi database không có đánh giá",
+      "question": "Quán nào được đánh giá cao?",
+      "http_status": null,
+      "response_structure_valid": null,
+      "place_count": 0,
+      "places": [],
+      "answer": null,
+      "search_time_ms": null,
+      "generation_time_ms": null,
+      "total_time_ms": null,
+      "detected_area": null,
+      "checks": [
+        {
+          "name": "api_http",
+          "result": "FAIL",
+          "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+        }
+      ],
+      "result": "FAIL",
+      "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+    },
+    {
+      "test_id": "H",
+      "test_name": "Hỏi trạng thái mở cửa hiện tại",
+      "question": "Quán nào đang mở ngay bây giờ?",
+      "http_status": null,
+      "response_structure_valid": null,
+      "place_count": 0,
+      "places": [],
+      "answer": null,
+      "search_time_ms": null,
+      "generation_time_ms": null,
+      "total_time_ms": null,
+      "detected_area": null,
+      "checks": [
+        {
+          "name": "api_http",
+          "result": "FAIL",
+          "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+        }
+      ],
+      "result": "FAIL",
+      "reason": "Could not connect to ASP.NET Core API. Check the API URL and service status."
+    }
+  ]
+}

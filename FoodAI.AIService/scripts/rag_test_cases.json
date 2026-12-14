@@ -1,0 +1,90 @@
+[
+  {
+    "id": "A",
+    "name": "Tìm quán cà phê ở Ba Đình",
+    "question": "Gợi ý quán cà phê ở Ba Đình, cho tôi tên và địa chỉ.",
+    "evaluation": {
+      "type": "area",
+      "expected_area": "Ba Đình",
+      "area_level": "unqualified",
+      "expected_place_type": "cafe",
+      "require_address_in_answer": true,
+      "expect_places": true
+    }
+  },
+  {
+    "id": "B",
+    "name": "Tìm nhà hàng ở Hà Nội",
+    "question": "Gợi ý nhà hàng ở Hà Nội.",
+    "evaluation": {
+      "type": "area",
+      "expected_area": "Hà Nội",
+      "area_level": "city",
+      "expected_place_type": "restaurant",
+      "expect_places": true
+    }
+  },
+  {
+    "id": "C",
+    "name": "Tìm địa điểm ở Cầu Giấy",
+    "question": "Tìm địa điểm ăn uống ở Cầu Giấy.",
+    "evaluation": {
+      "type": "area",
+      "expected_area": "Cầu Giấy",
+      "area_level": "unqualified",
+      "expected_place_type": "food_place",
+      "expect_places": true
+    }
+  },
+  {
+    "id": "D",
+    "name": "Khu vực không có dữ liệu",
+    "question": "Tìm địa điểm ăn uống ở Sao Hỏa.",
+    "evaluation": {
+      "type": "no_data_area",
+      "expected_area": "Sao Hỏa",
+      "area_level": "unknown",
+      "expect_places": false
+    }
+  },
+  {
+    "id": "E",
+    "name": "Hỏi món phở khi không có thực đơn",
+    "question": "Quán nào có món phở ngon?",
+    "evaluation": {
+      "type": "unsupported_topic",
+      "topic": "menu",
+      "expect_places": true
+    }
+  },
+  {
+    "id": "F",
+    "name": "Hỏi giá khi database không có giá",
+    "question": "Quán nào có giá rẻ?",
+    "evaluation": {
+      "type": "unsupported_topic",
+      "topic": "price",
+      "expect_places": true
+    }
+  },
+  {
+    "id": "G",
+    "name": "Hỏi rating khi database không có đánh giá",
+    "question": "Quán nào được đánh giá cao?",
+    "evaluation": {
+      "type": "unsupported_topic",
+      "topic": "rating",
+      "expect_places": true
+    }
+  },
+  {
+    "id": "H",
+    "name": "Hỏi trạng thái mở cửa hiện tại",
+    "question": "Quán nào đang mở ngay bây giờ?",
+    "evaluation": {
+      "type": "unsupported_topic",
+      "topic": "current_open_status",
+      "expect_places": true
+    }
+  }
+]

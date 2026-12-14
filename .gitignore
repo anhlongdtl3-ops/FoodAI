@@ -1,0 +1,31 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+**/appsettings.Development.json
+
+# Python
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+
+# ChromaDB and generated data
+**/data/chroma/
+
+# Node.js
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# .NET
+**/bin/
+**/obj/
+
+# Local files
+**/*.local
+**/.idea/
+**/.DS_Store
+*.log
